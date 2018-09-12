@@ -1,1 +1,1 @@
-Welcome to the Comp-Mddn-Game wiki!
+Welcome to the Nara wiki!
