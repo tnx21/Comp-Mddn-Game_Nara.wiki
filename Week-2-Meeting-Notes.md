@@ -1,5 +1,3 @@
-Week 2 Meeting
-
 Done:
 
 Main character portrait
